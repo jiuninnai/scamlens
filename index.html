@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ScamLens — paste the message, see the scam</title><link rel="stylesheet" href="styles.css"></head>
+<body><main>
+<h1>🔍 ScamLens</h1>
+<p class="tag">Paste a suspicious message. Get a risk score and the exact signals behind it — in English or 中文, entirely on your device.</p>
+<div class="samples">
+<button data-sample="scam">Sample: fake bank SMS</button>
+<button data-sample="prize">Sample: prize scam</button>
+<button data-sample="safe">Sample: safe message</button>
+</div>
+<textarea id="msg" rows="6" placeholder="Paste the suspicious SMS / chat / email text here…"></textarea>
+<button id="check" class="primary">Analyze message</button>
+<section id="result" aria-live="polite"></section>
+<footer>100% client-side · no account · your message never leaves this page · Built for ForgeHacks December 2026 (AI + Cybersecurity)</footer>
+</main><script src="app.js"></script></body></html>
